@@ -2,20 +2,28 @@
 
 A full-featured e-commerce platform built with React + Vite.
 
+## 🔗 Live Demo
+
+Check out the live version: [Zaptro](https://zaptro.netlify.app/)
+
 ## ✨ Features
 
 - 🛍️ Browse products
 - 🛒 Add to cart
 - 📱 Fully responsive
 - 🔍 Filter by categories
-- 🏷️ Product details page
+- 🔐 User authentication (Clerk)
+- 🎠 Product carousel
+- 📦 Local storage for cart
 
 ## 🛠️ Tech Stack
 
-- React.js
-- Vite
-- Context API
-- CSS3
+- **React.js** - Frontend library
+- **Tailwind CSS** - Styling
+- **Context API** - State management
+- **Clerk** - User authentication
+- **React Slick** - Carousel
+- **Vite** - Build tool
 
 ## 🚀 Quick Start
 
